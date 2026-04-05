@@ -44,21 +44,3 @@ cd backend
 # Inicie o servidor
 python main.py
 ```
-
-### 2. Frontend (Apache)
-Para rodar a interface Web, siga os passos abaixo:
-
-Mova os arquivos da pasta /frontend para o diretório raiz do seu servidor Apache (ex: /var/www/html ou htdocs).
-
-Certifique-se de que o Apache está rodando na porta 80.
-
-Acesse via browser através do endereço: http://localhost.
-
-### 📌 Funcionalidades
-Busca em Tempo Real: Localize qualquer Pokémon pelo nome ou ID.
-
-Cards Detalhados: Exibição de fotos e atributos vindos da PokéAPI.
-
-Sistema de Favoritos: Salve seus Pokémons preferidos na nuvem com MongoDB Atlas.
-
-Persistência: Visualize sua lista de favoritos a qualquer momento, mesmo após recarregar a página.
